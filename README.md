@@ -1,4 +1,4 @@
-# 💫 About Me:
+About Me:
 Third-Year Information Technology Engineering student at PVG COET, Pune | GPA: 9.29 (through Semester IV).<br><br>Currently working on Python-based development, backend applications, and AI/ML projects.<br><br>Looking to collaborate on open-source projects, backend development, AI/ML, Generative AI, and cybersecurity.<br><br>Looking for help with system design, scalable backend architecture, AWS, Docker, and cloud deployment.<br><br>Currently learning Python, DSA, backend development, REST APIs, Generative AI, RAG, Machine Learning, and Cloud Computing.<br><br>Ask me about Python, Java, C++, JavaScript, React, Node.js, Express.js, FastAPI, PostgreSQL, AI/ML, and my projects NetForec and DocuMind AI.<br><br>Outside tech, I enjoy sketching, painting, dancing, and creative design. An MS Dhoni and CSK fan.
 
 
